@@ -1,6 +1,6 @@
 name: test
 
-on: [push]
+on: [push, workflow_dispatch]
 
 jobs:
   test:
@@ -20,4 +20,3 @@ jobs:
         luarocks install busted
     - name: test
       run: ./run_tests.sh
-        
